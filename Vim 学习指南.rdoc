@@ -1,3 +1,9 @@
 1.开启vim语法高亮
     1）执行 cp /usr/share/vim/vimrc ~/.vimrc
     2）再执行 vim ~/.vimrc ,在文件最后加入 syntax on
+
+2.命令
+    1）x -> 删除当前光标所在的字符
+    2）dd -> 删除当前行，并把删除的行存在剪切板里
+    3）p -> 粘贴
+    4):help <command> -> 显示相关命令的帮助 
