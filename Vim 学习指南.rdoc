@@ -16,3 +16,4 @@
 3.使用技巧
     1)vimdiff比较两个文件差异
         vimdiff file1 file2 或 vim -d file1 file2
+      假如已经vim file1了，可以:vertical diffsplit file2
