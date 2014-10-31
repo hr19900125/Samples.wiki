@@ -17,4 +17,4 @@
     1)vimdiff比较两个文件差异
         vimdiff file1 file2 或 vim -d file1 file2
       假如已经vim file1了，可以:vertical diffsplit file2
-      上连接 http://www.ibm.com/developerworks/cn/linux/l-vimdiff/
+      上链接 http://www.ibm.com/developerworks/cn/linux/l-vimdiff/
