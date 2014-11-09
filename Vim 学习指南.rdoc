@@ -18,6 +18,8 @@
     13) :w ->保存文件
     14) saveas newPath -> 另存为
     15) :bn -> 打开多个文件时，跳到下一个文件 :bp -> 跳到上一个文件
+    16) . -> 执行上一次的命令
+    17) N<command> -> 重复执行N次命令
 3.使用技巧
     1)vimdiff比较两个文件差异
         vimdiff file1 file2 或 vim -d file1 file2
