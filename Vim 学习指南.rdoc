@@ -40,3 +40,6 @@
         vimdiff file1 file2 或 vim -d file1 file2
       假如已经vim file1了，可以:vertical diffsplit file2
       上链接 http://www.ibm.com/developerworks/cn/linux/l-vimdiff/
+
+4.Vim 分屏
+    1)vim -On file1 file2 垂直分屏 / vim -on file1 file2 水平分屏  (n是数字，表示分几个屏)
