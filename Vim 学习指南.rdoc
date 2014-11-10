@@ -43,3 +43,6 @@
 
 4.Vim 分屏
     1)vim -On file1 file2 垂直分屏 / vim -on file1 file2 水平分屏  (n是数字，表示分几个屏)
+    2):new 创建一个空白屏
+    3):split 对当前光标所在的窗口进行水平分屏
+    4):vsplite 对当前光标所在的窗口进行竖直分屏
